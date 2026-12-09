@@ -33,4 +33,4 @@ Python · TypeScript · Next.js · React · Supabase / PostgreSQL · Claude API 
 
 #### Find me
 
-[Portfolio](https://flight-portfolio-six.vercel.app/#portfolio) · [LinkedIn](https://www.linkedin.com/in/luka-gatserelia-43a4ba268/) · [dadebiti.ge](https://dadebiti.ge)
+[Portfolio](https://www.lukagatserelia.com/#portfolio) · [LinkedIn](https://www.linkedin.com/in/luka-gatserelia-43a4ba268/) · [dadebiti.ge](https://dadebiti.ge)
